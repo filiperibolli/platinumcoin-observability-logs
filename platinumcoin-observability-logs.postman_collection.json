@@ -1,0 +1,25 @@
+{
+	"info": {
+		"_postman_id": "0a42f683-7dee-4802-ab52-833364d922d6",
+		"name": "platinumcoin-observability-logs",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "42592767"
+	},
+	"item": [
+		{
+			"name": "platinumcoin-observability-logs-receiver",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "x-correlation-id",
+						"value": "36f8ad66-d66a-46cf-a3f9-109a622024eb",
+						"type": "text"
+					}
+				],
+				"url": "http://localhost:8081/orders/49bd7d90-f4e2-4aa9-ac19-c524f9af3381"
+			},
+			"response": []
+		}
+	]
+}
